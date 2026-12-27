@@ -1,4 +1,4 @@
-// Name: [Your Full Name]
+// Name: Osei Mensah Bonsu
 // Student ID: 22481337
 // Question: Q1 - Encapsulation
 

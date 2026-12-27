@@ -1,8 +1,8 @@
 # DCIT 201 Assignment 1 - Java
 
-- **Full Name:** [Replace with your full name]
+- **Full Name:** Osei Mensah Bonsu
 - **Student ID:** 22481337
-- **Public Repository:** https://github.com/[replace-with-github-username]/dcit201-assignment1-java-22481337
+- **Public Repository:** https://github.com/oseifresh/dcit201-assignment1-java-22481337
 
 ## How to Run
 
